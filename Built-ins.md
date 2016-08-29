@@ -85,7 +85,7 @@ Function|Description
 `[`|
 `\`|`foldl`. Same as `foldr`, but left-associative.
 `]`|
-`^`|`exponentation`.
+`^`|Bitwise xor.
 `_`|
 <code>`</code>|
 `a`|Logical and.
