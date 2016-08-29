@@ -51,9 +51,9 @@ Function|Description
 `/`|`foldr`. Takes an operation as `x` and a list as `y` and folds the using right-associative application of `x`.
 `:`|
 `;`|
-`<`|Less than. Vectorizes.
+`<`|Less than.
 `=`|Value equality. `True` if both items are equal, `False` otherwise.
-`>`|Greater than. Vectorizes.
+`>`|Greater than.
 `?`|
 `@`|
 `A`|Absolute value
@@ -81,14 +81,14 @@ Function|Description
 `W`|`pure` (alt. `return`). Wrap the value in a context.
 `X`|
 `Y`|
-`Z`|
+`Z`|`zipWith`. Vectorizes a function.
 `[`|
 `\`|`foldl`. Same as `foldr`, but left-associative.
 `]`|
 `^`|`exponentation`.
 `_`|
 <code>`</code>|
-`a`|Logical and. vectorizes.
+`a`|Logical and.
 `b`|Convert `x` from base 10 to base `y`.
 `c`|
 `d`|
@@ -102,7 +102,7 @@ Function|Description
 `l`|`logBase`. Logarithm of `x` to base `y`
 `m`|`fmap`. Mapping over any `Functor`
 `n`|
-`o`|Logical or. vectorizes.
+`o`|Logical or.
 `p`|`ap` (or `<*>`)
 `q`|
 `r`|`replicate`. Repeats `y` `x` times.
