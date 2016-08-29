@@ -20,7 +20,7 @@ Function|Description
 `Ç`|
 `Ð`|
 `Ñ`|
-`×`|
+`×`|Multiplication.
 `Ø`|
 `Œ`|
 `Þ`|
@@ -31,7 +31,7 @@ Function|Description
 `ı`|
 `ȷ`|
 `ñ`|
-`÷`|
+`÷`|Floating point division.
 `ø`|
 `œ`|
 `þ`|
@@ -43,7 +43,7 @@ Function|Description
 `%`|Modulus.
 `&`|Bitwise and.
 `'`|
-`*`|Multiplication.
+`*`|
 `+`|Addition.
 `,`|
 `-`|Subtraction.
@@ -87,7 +87,7 @@ Function|Description
 `]`|
 `^`|`exponentation`.
 `_`|
-```|
+<code>`</code>|
 `a`|Logical and. vectorizes.
 `b`|Convert `x` from base 10 to base `y`.
 `c`|
