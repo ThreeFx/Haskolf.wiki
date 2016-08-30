@@ -89,8 +89,8 @@ Function|Description
 `_`|
 <code>`</code>|
 `a`|Logical and.
-`b`|Convert `x` from base 10 to base `y`.
-`c`|
+`b`|
+`c`|`chunk`. Split on every n-th element.
 `d`|
 `e`|
 `f`|
@@ -106,7 +106,7 @@ Function|Description
 `p`|`ap` (or `<*>`)
 `q`|
 `r`|`replicate`. Repeats `y` `x` times.
-`s`|
+`s`|`splitOn`. Given a character and a list, split the list on every occurence of the character and remove empty lists.
 `t`|
 `u`|
 `v`|
@@ -203,7 +203,7 @@ Function|Description
 `Ẏ`|
 `Ż`|
 `ạ`|
-`ḅ`|
+`ḅ`|Convert a string from base y to a base 10 integer.
 `ḍ`|
 `ẹ`|
 `ḥ`|
@@ -222,7 +222,7 @@ Function|Description
 `ỵ`|
 `ẓ`|
 `ȧ`|
-`ḃ`|
+`ḃ`|Convert `x` from base 10 to base `y`.
 `ċ`|
 `ḋ`|
 `ė`|
