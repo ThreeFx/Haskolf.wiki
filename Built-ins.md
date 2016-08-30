@@ -39,7 +39,7 @@ Function|Description|Status
 `!`|Factorial.|Implemented
 `"`||
 `#`||
-`$`||
+`$`|Function application|To be implemented
 `%`|Modulus.|Implemented
 `&`|Bitwise and.|Implemented
 `'`||
