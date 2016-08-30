@@ -3,7 +3,7 @@
 These are the built-in functions of the language. `x` denotes the left argument, `y` the right.
 
 Function|Description|Status
-------|------|
+------|------|------
 `¡`||
 `¢`||
 `£`||
