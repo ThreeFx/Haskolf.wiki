@@ -79,7 +79,7 @@ Function|Description
 `U`|
 `V`|
 `W`|`pure` (alt. `return`). Wrap the value in a context.
-`X`|
+`X`|`flip`. Reverse the arguments of a binary function.
 `Y`|
 `Z`|`zipWith`. Vectorizes a function.
 `[`|
@@ -93,7 +93,7 @@ Function|Description
 `c`|
 `d`|
 `e`|
-`f`|`flip`. Reverse the arguments of a binary function.
+`f`|
 `g`|
 `h`|
 `i`|
